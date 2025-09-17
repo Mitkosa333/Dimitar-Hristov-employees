@@ -1,0 +1,46 @@
+/* Minimal table styles */
+.collaborations-container {
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.collaborations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.collaborations-table th,
+.collaborations-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.collaborations-table th {
+  background: #f7f7f7;
+  position: sticky;
+  top: 0;
+}
+
+.loading-spinner {
+  padding: 24px;
+  text-align: center;
+}
+
+.error-message {
+  padding: 16px;
+  color: #d32f2f;
+  text-align: center;
+}
+
+.empty-state {
+  padding: 24px;
+  color: #666666;
+  text-align: center;
+}

@@ -1,0 +1,128 @@
+.file-upload-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.file-upload-container h2 {
+  color: #495057;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.file-input-wrapper {
+  position: relative;
+}
+
+.file-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.file-input-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #4285f4;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  border: 2px solid #4285f4;
+}
+
+.upload-button {
+  padding: 12px 32px;
+  background: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  min-width: 140px;
+}
+
+.upload-button.disabled {
+  background: #999999;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.status-message {
+  padding: 16px;
+  border-radius: 8px;
+  margin: 16px 0;
+  font-weight: 500;
+  text-align: center;
+}
+
+.status-message.success {
+  background: #f0f0f0;
+  color: #333333;
+  border: 1px solid #cccccc;
+}
+
+.status-message.error {
+  background: #f0f0f0;
+  color: #333333;
+  border: 1px solid #cccccc;
+}
+
+.status-message.info {
+  background: #f0f0f0;
+  color: #333333;
+  border: 1px solid #cccccc;
+}
+
+.upload-info {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: left;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.upload-info h4 {
+  color: #495057;
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.upload-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.upload-info li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.upload-info li:last-child {
+  border-bottom: none;
+}
+
+.upload-info strong {
+  color: #007bff;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .upload-section {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
